@@ -209,6 +209,17 @@ If you find this work useful in your research, please consider citing:
 }
 ```
 
+## License & Acknowledgements
+
+Unless otherwise specified, original code and weights released for UniADet are licensed under the **Apache License 2.0** (see [LICENSE](./LICENSE)).
+
+This work utilizes vision backbones governed by their respective licenses and terms:
+* **CLIP**: **MIT License**
+* **DINOv2**: **Apache License 2.0**
+* **DINOv3**: **DINOv3 License**
+
+UniADet weights follow the project license above; third-party backbone weights must be obtained from their official sources and used in compliance with their respective licenses and access terms.
+
 ## Star History
 
 <p align="center">
